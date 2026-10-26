@@ -1,0 +1,4 @@
+interface:
+  display_name: "Бриф, аудит и KPI"
+  short_description: "Практический процесс с проверкой данных и ограничений"
+  default_prompt: "Используй $marketing-brief-kpi, чтобы выполнить задачу по моим данным, отделив факты от допущений."

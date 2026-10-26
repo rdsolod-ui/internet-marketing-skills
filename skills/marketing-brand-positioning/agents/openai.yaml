@@ -1,0 +1,4 @@
+interface:
+  display_name: "Позиционирование бренда"
+  short_description: "Практический процесс с проверкой данных и ограничений"
+  default_prompt: "Используй $marketing-brand-positioning, чтобы выполнить задачу по моим данным, отделив факты от допущений."
